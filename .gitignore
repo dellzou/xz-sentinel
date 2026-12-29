@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# SSH 密钥备份（运维用途，不进仓库）
+.ssh-backup/
+tests/.test-*
+
+# 临时探针、试跑目录、一次性分析产物：一律以点开头且不拘名字。
+# 仓库里已入库的文件都是不带前导点的，所以这条不会误伤。
+.*
+!/.gitattributes
+!/.gitignore
+
+# 本地运维交接记录（含内网/个人信息，不进公开仓库）
+HANDOVER.md
